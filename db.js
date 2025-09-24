@@ -1,5 +1,6 @@
 const mongoose = require("mongoose");
-require("dotenv").config(); // load .env file
+// require("dotenv").config(); // <-- this loads .env
+require("dotenv").config({ path: "./test.env" }); // explicitly load test.env
 
 const options = {
   useNewUrlParser: true,
@@ -16,5 +17,3 @@ const main = async () => {
 };
 
 module.exports = main;
-
- 
